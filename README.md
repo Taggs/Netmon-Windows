@@ -8,6 +8,8 @@ A tiny network traffic monitor that sits on the Windows 11 taskbar: live upload/
 - **~2 MB** private memory and **~0.05 %** of one CPU core at idle (measured; see [Footprint](#footprint))
 - No network traffic, no telemetry, no admin rights
 
+[![build](https://github.com/Taggs/Netmon-Windows/actions/workflows/build.yml/badge.svg)](https://github.com/Taggs/Netmon-Windows/actions/workflows/build.yml)
+
 ## Install
 
 1. Download `netmon.exe` from the [latest release](https://github.com/Taggs/Netmon-Windows/releases/latest) and put it anywhere (e.g. `%USERPROFILE%\bin`).
@@ -82,7 +84,7 @@ pacman -S mingw-w64-ucrt-x86_64-gcc make
 make CC=gcc WINDRES=windres
 ```
 
-Each release ships `netmon.exe` and its SHA-256.
+Every push is built by GitHub Actions; pushing a `v*` tag publishes a release with `netmon.exe` and its SHA-256.
 
 ## Limitations
 
