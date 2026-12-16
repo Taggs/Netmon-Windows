@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+*.res
+*.sha256
+*.tmp
